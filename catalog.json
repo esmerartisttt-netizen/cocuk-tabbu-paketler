@@ -10,7 +10,7 @@
       "cardCount": 100,
       "visualCount": 100,
       "version": 1,
-      "file": "packs/hayvanlar-doga-1-v1.tpk",
+      "file": "packs/packs/hayvanlar-doga-1-v1.tpk",
       "size": 2468166,
       "sha256": "ad86f5953d674b934f76d194b333b4db9bbb4640e2536e4dd933d1443489cefe"
     },
@@ -23,7 +23,7 @@
       "cardCount": 100,
       "visualCount": 100,
       "version": 1,
-      "file": "packs/esyalar-gunluk-yasam-2-v1.tpk",
+      "file": "packs/packs/esyalar-gunluk-yasam-2-v1.tpk",
       "size": 538662,
       "sha256": "4fcee1e25f06af7ddc5d348e662d18155c55e2f58ddc994aa04c7126bd824ead"
     },
@@ -36,7 +36,7 @@
       "cardCount": 100,
       "visualCount": 100,
       "version": 1,
-      "file": "packs/yiyecekler-mutfak-3-v1.tpk",
+      "file": "packs/packs/yiyecekler-mutfak-3-v1.tpk",
       "size": 870377,
       "sha256": "95d4b609870b30c217bf9bed62acc9ca3cd61c8a1d91a7a591186e7fa4ab4984"
     },
@@ -49,7 +49,7 @@
       "cardCount": 100,
       "visualCount": 100,
       "version": 1,
-      "file": "packs/tasitlar-yolculuk-4-v1.tpk",
+      "file": "packs/packs/tasitlar-yolculuk-4-v1.tpk",
       "size": 884199,
       "sha256": "f80387acca2d4d17a118d8289e2a7729b7f5eb54f478d026d208e94d9a08eaf6"
     },
@@ -62,7 +62,7 @@
       "cardCount": 100,
       "visualCount": 100,
       "version": 1,
-      "file": "packs/meslekler-5-v1.tpk",
+      "file": "packs/packs/meslekler-5-v1.tpk",
       "size": 1094501,
       "sha256": "7e87487ea3b227723a29b21f29b37d33a7ecd0726dbc6594dab0e86429990cb0"
     },
@@ -75,7 +75,7 @@
       "cardCount": 100,
       "visualCount": 100,
       "version": 1,
-      "file": "packs/islam-6-v1.tpk",
+      "file": "packs/packs/islam-6-v1.tpk",
       "size": 1044570,
       "sha256": "ac3de99554f8f851f7517b56f8e7fe952c4f114a06eac8a3204516a33118a7c9"
     }
